@@ -26,8 +26,9 @@ ThisBuild / developers := List(
 )
 ThisBuild / version := "0.0.1"
 
-ThisBuild / scalaVersion := "3.6.4"
-//
+ThisBuild / scalaVersion := "3.8.2"
+ThisBuild / javacOptions ++= Seq("-source", "21", "-target", "21")
+ThisBuild / scalacOptions ++= Seq("-release", "21")
 ThisBuild / tlSonatypeUseLegacyHost := false
 
 import xerial.sbt.Sonatype.sonatypeCentralHost
@@ -96,13 +97,15 @@ lazy val root = (project in file("."))
   .settings(
     name := "storch-opencv"
   )
-libraryDependencies += "org.bytedeco" % "javacv" % "1.5.12"  //classifier "windows-x86_64"
+libraryDependencies += "org.bytedeco" % "javacv" % "1.5.13"  //classifier "windows-x86_64"
 // https://mvnrepository.com/artifact/org.imagemagick/imagemagick-distribution
 //libraryDependencies += "org.imagemagick" % "imagemagick-distribution" % "7.1.0-16-ci-11"
 // https://mvnrepository.com/artifact/org.bytedeco/opencv
-libraryDependencies += "org.bytedeco" % "opencv" % "4.11.0-1.5.12" classifier "windows-x86_64"
+// Source: https://mvnrepository.com/artifact/org.bytedeco/opencv
+libraryDependencies += "org.bytedeco" % "opencv" % "4.13.0-1.5.13"
+//libraryDependencies += "org.bytedeco" % "opencv" % "4.11.0-1.5.12" classifier "windows-x86_64"
 // https://mvnrepository.com/artifact/org.bytedeco/opencv-platform
-libraryDependencies += "org.bytedeco" % "opencv-platform" % "4.11.0-1.5.12"
+libraryDependencies += "org.bytedeco" % "opencv-platform" % "4.13.0-1.5.13"
 // https://mvnrepository.com/artifact/org.bytedeco/ffmpeg
 //libraryDependencies += "org.bytedeco" % "ffmpeg" % "7.1.1-1.5.12" classifier "windows-x86_64"
 //// https://mvnrepository.com/artifact/org.bytedeco/ffmpeg-platform

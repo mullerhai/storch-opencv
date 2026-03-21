@@ -1,5 +1,5 @@
 addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.5.2")
-addSbtPlugin("org.bytedeco" % "sbt-javacpp" % "1.17")
+//addSbtPlugin("org.bytedeco" % "sbt-javacpp" % "1.17")
 addSbtPlugin("org.scalameta" % "sbt-mdoc" % "2.5.2")
 addSbtPlugin("com.github.sbt" % "sbt-unidoc" % "0.5.0")
 addSbtPlugin("org.typelevel" % "sbt-typelevel" % "0.6.5")
